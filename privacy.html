@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - momemo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root { --primary: #FF6B9D; --dark: #1C1C1E; --light-bg: #F2F2F7; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif; background: #fff; color: #1C1C1E; }
+    .hero { background: linear-gradient(135deg, #FF6B9D 0%, #C44FD8 100%); color: white; padding: 60px 0; }
+    .hero h1 { font-size: 2.2rem; font-weight: 800; }
+    .hero p { opacity: 0.85; margin: 0; }
+    .back-link { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+    .back-link:hover { color: white; }
+    .content { max-width: 780px; margin: 60px auto; padding: 0 20px 80px; }
+    h2 { font-size: 1.3rem; font-weight: 700; margin-top: 48px; margin-bottom: 16px; padding-left: 14px; border-left: 4px solid var(--primary); }
+    h3 { font-size: 1.05rem; font-weight: 600; margin-top: 28px; margin-bottom: 10px; color: var(--primary); }
+    p, li { line-height: 1.85; color: #333; font-size: 0.97rem; }
+    ul { padding-left: 1.5rem; }
+    .info-box { background: var(--light-bg); border-radius: 14px; padding: 24px 28px; margin: 24px 0; }
+    .info-box p { margin: 0; font-size: 0.95rem; }
+    .updated { color: #888; font-size: 0.88rem; margin-top: 8px; }
+    footer { background: var(--dark); color: #aaa; text-align: center; padding: 28px; font-size: 0.88rem; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.93rem; }
+    th { background: var(--primary); color: white; padding: 12px 16px; text-align: left; }
+    td { padding: 12px 16px; border-bottom: 1px solid #E5E5EA; vertical-align: top; }
+    tr:nth-child(even) td { background: #F9F9F9; }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="container">
+    <a href="index.html" class="back-link">← 戻る</a>
+    <h1>🔒 プライバシーポリシー</h1>
+    <p class="updated">最終更新日：2025年3月26日</p>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="info-box">
+    <p>momemo（以下「本サービス」）は、カップルがお互いの気持ちを共有し、AIのサポートを通じて良好な関係を築くためのiOSアプリです。本プライバシーポリシーでは、収集する情報・利用目的・第三者提供について説明します。</p>
+  </div>
+
+  <h2>1. 収集する情報</h2>
+
+  <h3>1-1. ユーザーが提供する情報</h3>
+  <table>
+    <thead><tr><th>データ種別</th><th>内容</th><th>目的</th></tr></thead>
+    <tbody>
+      <tr><td>メールアドレス</td><td>ログイン認証に使用</td><td>アカウント管理</td></tr>
+      <tr><td>表示名</td><td>パートナーに表示されるニックネーム</td><td>サービス提供</td></tr>
+      <tr><td>年齢</td><td>任意入力のプロフィール情報</td><td>AIアドバイス精度向上</td></tr>
+      <tr><td>MBTI・ラブランゲージ</td><td>性格プロフィール</td><td>AIアドバイス精度向上</td></tr>
+      <tr><td>入力テキスト</td><td>音声書き起こし・清書された気持ちの記録</td><td>パートナーへの共有・AIアドバイス生成</td></tr>
+    </tbody>
+  </table>
+
+  <h3>1-2. 自動的に収集される情報</h3>
+  <ul>
+    <li>デバイストークン（プッシュ通知送信のため）</li>
+    <li>アプリの利用状況（クラッシュレポートのみ）</li>
+  </ul>
+
+  <h2>2. 情報の利用目的</h2>
+  <ul>
+    <li>本サービスの提供・維持・改善</li>
+    <li>パートナーへの気持ちの共有</li>
+    <li>AIによる文章清書・関係改善アドバイスの生成</li>
+    <li>プッシュ通知の送信（パートナーの提出通知・アドバイス完成通知）</li>
+    <li>サポート対応</li>
+  </ul>
+
+  <h2>3. 第三者への情報提供</h2>
+  <p>以下のサービスに情報を送信することがあります。</p>
+  <table>
+    <thead><tr><th>サービス名</th><th>用途</th><th>データの種類</th><th>プライバシーポリシー</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Supabase<br><small>（Amazon Web Services, ap-northeast-1）</small></td>
+        <td>認証・データベース</td>
+        <td>全ユーザーデータ</td>
+        <td><a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></td>
+      </tr>
+      <tr>
+        <td>Google（Gemini API）</td>
+        <td>AI清書・アドバイス生成</td>
+        <td>入力テキスト（匿名化）</td>
+        <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+      </tr>
+      <tr>
+        <td>Apple（APNs）</td>
+        <td>プッシュ通知</td>
+        <td>デバイストークンのみ</td>
+        <td><a href="https://www.apple.com/jp/legal/privacy/" target="_blank">apple.com/jp/legal/privacy</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>上記以外の第三者に、ユーザーの個人情報を販売・賃貸することはありません。法令に基づく要請があった場合を除き、無断で第三者に提供することはありません。</p>
+
+  <h2>4. データの保管・保護</h2>
+  <ul>
+    <li>データはSupabase（AWS ap-northeast-1 東京リージョン）に保存されます</li>
+    <li>通信はすべてTLS暗号化されています</li>
+    <li>Row Level Security（RLS）により、各ユーザーは自分とパートナーのデータのみアクセス可能です</li>
+    <li>音声データおよび生の書き起こしテキストはサーバーに保存されません（AIへの送信後即時破棄）</li>
+  </ul>
+
+  <h2>5. データの保管期間・削除</h2>
+  <ul>
+    <li>アカウント削除のリクエストは <a href="mailto:support@momemo.jp">support@momemo.jp</a> まで連絡してください</li>
+    <li>カップルペアリングを解除した場合、共有データへのアクセスは即時停止されます</li>
+    <li>1年間利用がない場合、データは自動削除されます</li>
+  </ul>
+
+  <h2>6. 未成年者のプライバシー</h2>
+  <p>本サービスは16歳以上を対象としています。16歳未満のユーザーから意図的に個人情報を収集することはありません。</p>
+
+  <h2>7. ポリシーの変更</h2>
+  <p>本ポリシーを変更する場合、このページに新しいポリシーを掲載するとともに、アプリ内でお知らせします。重要な変更の場合はプッシュ通知またはメールでご連絡します。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <div class="info-box">
+    <p>プライバシーに関するご質問・データ削除のご要望は下記までご連絡ください。</p>
+    <p style="margin-top:12px;"><strong>メール：</strong> <a href="mailto:support@momemo.jp">support@momemo.jp</a></p>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2025 momemo. All rights reserved.</p>
+  <p style="margin-top:6px;"><a href="index.html" style="color:#aaa;">トップへ戻る</a></p>
+</footer>
+
+</body>
+</html>

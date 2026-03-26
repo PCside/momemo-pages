@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>momemo - 法的情報</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root { --primary: #FF6B9D; --dark: #1C1C1E; --light-bg: #F2F2F7; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif; background: #fff; color: #1C1C1E; }
+    .hero { background: linear-gradient(135deg, #FF6B9D 0%, #C44FD8 100%); color: white; padding: 80px 0; text-align: center; }
+    .hero h1 { font-size: 3rem; font-weight: 800; letter-spacing: -1px; }
+    .hero p { font-size: 1.1rem; opacity: 0.9; }
+    .card-link { background: white; border-radius: 20px; padding: 36px; text-align: center; box-shadow: 0 4px 24px rgba(0,0,0,0.08); text-decoration: none; color: inherit; display: block; transition: transform 0.2s, box-shadow 0.2s; }
+    .card-link:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(0,0,0,0.12); color: inherit; }
+    .card-link .icon { font-size: 3rem; margin-bottom: 16px; }
+    .card-link h2 { font-size: 1.4rem; font-weight: 700; margin-bottom: 8px; }
+    .card-link p { color: #888; font-size: 0.95rem; margin: 0; }
+    section { padding: 80px 0; background: var(--light-bg); }
+    footer { background: var(--dark); color: #aaa; text-align: center; padding: 32px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="container">
+      <h1>momemo</h1>
+      <p>揉める前にメモして、お互いを理解し合おう</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5">
+          <a href="privacy.html" class="card-link">
+            <div class="icon">🔒</div>
+            <h2>プライバシーポリシー</h2>
+            <p>個人情報の取り扱いについて</p>
+          </a>
+        </div>
+        <div class="col-md-5">
+          <a href="terms.html" class="card-link">
+            <div class="icon">📄</div>
+            <h2>利用規約</h2>
+            <p>サービス利用の条件について</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 momemo. All rights reserved.</p>
+    <p style="margin-top:8px;"><a href="mailto:support@momemo.jp" style="color:#aaa;">support@momemo.jp</a></p>
+  </footer>
+</body>
+</html>
